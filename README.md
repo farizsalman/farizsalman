@@ -4,389 +4,586 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&pause=1200&color=A78BFA&center=true&vCenter=true&width=700&height=50&lines=Hi%2C+I'm+Salman+Faris+T" alt="name" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&pause=1500&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi,+I'm+Salman+Faris+T" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=800&color=8B8FA3&center=true&vCenter=true&width=600&height=35&lines=Machine+Learning+Engineer;Generative+AI+%26+LLM+Systems+Builder;RAG+%2B+Agentic+AI+%2B+Computer+Vision;Turning+Messy+Data+into+Production+AI" alt="roles" />
+### Machine Learning Engineer building production-ready AI systems—from predictive ML to Generative AI.
 
-**I build machine learning systems that go all the way to production —
-not notebooks that stay on a laptop.**
+<p>
+
+I build AI applications that move beyond notebooks into reliable, deployable systems.
+
+</p>
 
 <br/>
 
-<a href="https://github.com/farizsalman"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/farizsalmant"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://x.com/salmanfariz__"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-<a href="https://salmanfaris-one.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="mailto:farizsalmant@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/farizsalman">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/farizsalmant">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://salmanfaris-one.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="mailto:farizsalmant@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </div>
 
-<br/>
+---
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="2px"/>
+# 👋 About Me
 
-<br/>
+I'm a **Machine Learning Engineer** passionate about building AI systems that solve real-world problems.
 
-## 👋 About Me
+My work spans **Predictive Machine Learning, Computer Vision, Retrieval-Augmented Generation (RAG), and LLM-powered applications**, with a strong focus on building systems that are reproducible, scalable, and deployment-ready.
 
-I'm an ML Engineer from Bengaluru who likes taking AI systems from a raw CSV to something that actually runs in production. Most of my work sits at the intersection of **classic ML, computer vision, and Generative AI** — training models that predict real outcomes, and building LLM-powered systems that reason, retrieve, and act.
+Rather than stopping at model training, I enjoy designing complete ML workflows—from data engineering and feature design to evaluation, APIs, deployment, and automation.
 
-I care about the unglamorous parts most people skip: leakage-free feature engineering, evaluation that reflects reality, and pipelines that don't fall over outside a notebook. Right now I'm applying that at **FlyRank**, working on models that predict how content performs over time — and outside of work, building an agent orchestration layer that treats LLM agents like automatable workflow nodes.
+Currently, I'm working as a **Machine Learning Intern at FlyRank**, developing predictive models for SEO and content analytics while exploring production MLOps and multi-agent AI systems.
 
-<br/>
+---
 
-## 🎯 Right Now
+# 🚀 Current Focus
 
-<table width="100%">
+<table>
 <tr>
-<td width="25%" align="center">
 
-**📍 Based in**
-<br/>
-Bengaluru, India
+<td align="center" width="25%">
 
-</td>
-<td width="25%" align="center">
+### 💼 Working On
 
-**💼 Working on**
-<br/>
-Predictive ML @ FlyRank
+Predictive ML
+
+@ FlyRank
 
 </td>
-<td width="25%" align="center">
 
-**🧪 Building**
-<br/>
-AI Agent Orchestration Layer
+<td align="center" width="25%">
 
-</td>
-<td width="25%" align="center">
+### 🤖 Building
 
-**📚 Deepening**
-<br/>
-MLOps & Production AI
+AI Agent
+
+Orchestration Layer
 
 </td>
+
+<td align="center" width="25%">
+
+### 📚 Learning
+
+Production MLOps
+
+Cloud Deployment
+
+</td>
+
+<td align="center" width="25%">
+
+### 🎯 Interested In
+
+LLMs
+
+RAG
+
+Agentic AI
+
+</td>
+
 </tr>
 </table>
 
-<br/>
+---
 
-## 🧠 How I Build AI Systems
+# 🧠 Engineering Interests
 
-<div align="center">
+- Predictive Machine Learning
+- Time-Series Forecasting
+- Retrieval-Augmented Generation (RAG)
+- Agentic AI & Multi-Agent Systems
+- Large Language Models
+- Computer Vision
+- MLOps & Model Deployment
+- Production AI Infrastructure
 
-```
-  DATA              MODELING           GEN AI               DEPLOYMENT          AUTOMATION
-┌─────────┐       ┌───────────┐      ┌────────────┐        ┌────────────┐      ┌────────────┐
-│ Ingest  │  ───▶ │  Train &  │ ───▶ │  RAG +      │  ───▶  │  Serve via │ ───▶ │  Orchestrate│
-│ Clean   │       │  Evaluate │      │  Agents +   │        │  FastAPI + │      │  with n8n / │
-│ Engineer│       │  (leakage-│      │  Embeddings │        │  Docker    │      │  LLM Agents │
-│ features│       │   free)   │      │             │        │            │      │            │
-└─────────┘       └───────────┘      └────────────┘        └────────────┘      └────────────┘
-```
+---
 
-</div>
+# 🛠 Tech Stack
 
-This is the loop behind almost everything I ship — a content-performance model, a food classifier, or a multi-agent system are the same pipeline wearing different clothes.
+### Languages
 
-<br/>
+<p>
+<img src="https://skillicons.dev/icons?i=python,r,mysql"/>
+</p>
 
-## 🛠️ Engineering Toolkit
+---
 
-<table width="100%">
-<tr>
-<td valign="top" width="33%">
+### Machine Learning
 
-### 🔤 Languages & Core
-<img src="https://skillicons.dev/icons?i=python,r,mysql" />
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn"/>
+</p>
 
-</td>
-<td valign="top" width="33%">
+**Libraries**
 
-### 🧬 ML / Deep Learning
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" />
+- Pandas
+- NumPy
+- OpenCV
+- spaCy
+- NLTK
 
-</td>
-<td valign="top" width="33%">
+---
 
-### ⚙️ Backend & Infra
-<img src="https://skillicons.dev/icons?i=fastapi,docker,git,github" />
+### Generative AI
 
-</td>
-</tr>
-<tr>
-<td valign="top" width="33%">
+- LangChain
+- Hugging Face
+- Ollama
+- Prompt Engineering
+- RAG Pipelines
+- AI Agents
 
-### ✨ Generative AI & LLMs
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" /><br/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/RAG-6D28D9?style=flat-square" /><br/>
-<img src="https://img.shields.io/badge/Prompt%20Engineering-6D28D9?style=flat-square" />
+---
 
-</td>
-<td valign="top" width="33%">
+### Vector Databases
 
-### 🔍 Vector & Retrieval
-<img src="https://img.shields.io/badge/FAISS-005571?style=flat-square&logo=meta&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/ChromaDB-6A5ACD?style=flat-square" /><br/>
-<img src="https://img.shields.io/badge/Semantic%20Search-334155?style=flat-square" /><br/>
-<img src="https://img.shields.io/badge/Embeddings-334155?style=flat-square" />
+- FAISS
+- ChromaDB
+- Semantic Search
+- Embeddings
 
-</td>
-<td valign="top" width="33%">
+---
 
-### 👁️ Computer Vision
-<img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logoColor=black" /><br/>
-<img src="https://img.shields.io/badge/Roboflow-6706CE?style=flat-square&logo=roboflow&logoColor=white" /><br/>
-<img src="https://skillicons.dev/icons?i=opencv" />
+### Backend & Deployment
 
-</td>
-</tr>
-<tr>
-<td valign="top" width="33%">
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,docker,git,github"/>
+</p>
 
-### 🔄 MLOps & Automation
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/Zapier-FF4A00?style=flat-square&logo=zapier&logoColor=white" />
+---
 
-</td>
-<td valign="top" width="33%">
+### Analytics
 
-### 📊 Analytics & Viz
-<img src="https://skillicons.dev/icons?i=tableau" /><br/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+- Power BI
+- Tableau
+- SQL
 
-</td>
-<td valign="top" width="33%">
+---
 
-### 🗄️ NLP & Data
-<img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/NLTK-3776AB?style=flat-square" /><br/>
-<img src="https://skillicons.dev/icons?i=vscode" />
+### MLOps & Automation
 
-</td>
-</tr>
-</table>
+- MLflow
+- Docker
+- n8n
+- GitHub Actions (Learning)
 
-<br/>
-
-## 💼 Experience
+---
+# 💼 Experience
 
 <table width="100%">
+
 <tr>
-<td width="70%" valign="top">
 
-### Machine Learning Intern — **FlyRank**
-`June 2026 – Present`
+<td width="75%" valign="top">
 
-Building predictive ML models for SEO and content analytics. Constructing time-windowed datasets from large-scale content performance data, engineering leakage-free features, and training models to forecast content decline, recovery, and growth — evaluated with time-aware validation and ranking-based metrics.
+## Machine Learning Intern — FlyRank
+
+**June 2026 – Present**
+
+Building predictive machine learning models for SEO and content analytics using large-scale historical content performance data.
+
+**Key Contributions**
+
+- Designed time-aware datasets for forecasting content growth, decline, and recovery.
+- Engineered leakage-free features from warehouse-scale datasets.
+- Built and evaluated predictive models using temporal validation strategies.
+- Worked with ranking-oriented evaluation metrics for real-world forecasting tasks.
+- Collaborated on production-focused ML workflows supporting data-driven content decisions.
+
+**Focus**
+
+`Predictive ML` • `Feature Engineering` • `Time-Series Learning` • `Model Evaluation`
 
 </td>
-<td width="30%" valign="top">
 
-**Focus areas**
-<br/>
-Time-series ML · Feature Engineering · Ranking Evaluation
+<td width="25%" align="center">
+
+### Core Skills
+
+Python
+
+SQL
+
+Feature Engineering
+
+Forecasting
+
+Model Validation
 
 </td>
+
 </tr>
+
 <tr><td colspan="2"><br/></td></tr>
+
 <tr>
-<td width="70%" valign="top">
 
-### Data Science Intern — **Techolas Technologies**
-`March 2025 – December 2025 · Calicut, Kerala`
+<td width="75%" valign="top">
 
-Built preprocessing and analysis pipelines for 5,000+ student records. Ran feature engineering and exploratory analysis to support model development, then designed, trained, and evaluated models identifying student performance trends — delivering results as automated reporting workflows for cross-functional teams.
+## Data Science Intern — Techolas Technologies
+
+**March 2025 – December 2025**
+
+Worked on end-to-end data science workflows involving educational datasets, predictive analytics, and automated reporting.
+
+**Key Contributions**
+
+- Built preprocessing pipelines for datasets containing 5,000+ student records.
+- Performed feature engineering and exploratory data analysis.
+- Developed and evaluated predictive machine learning models.
+- Automated reporting workflows to improve analytical efficiency.
+- Collaborated with cross-functional teams to communicate insights.
+
+**Focus**
+
+`Data Pipelines` • `EDA` • `Predictive Modeling` • `Automation`
 
 </td>
-<td width="30%" valign="top">
 
-**Focus areas**
-<br/>
-Data Pipelines · Model Evaluation · Automated Reporting
+<td width="25%" align="center">
+
+### Core Skills
+
+Python
+
+Pandas
+
+Scikit-learn
+
+Visualization
+
+Reporting
 
 </td>
+
 </tr>
+
 <tr><td colspan="2"><br/></td></tr>
+
 <tr>
-<td width="70%" valign="top">
 
-### Open Source Contributor — **[Wecode Community](https://github.com/WeCode-Community-Dev)**
-`Ongoing`
+<td width="75%" valign="top">
 
-Contributing to community-built projects — **BookMyVenue**, **FoodSnap AI**, and **Pixel Peep** — through feature development, bug fixes, and testing. Working in a distributed dev environment via pull requests, issue tracking, and code reviews.
+## Open Source Contributor — WeCode Community
+
+**Ongoing**
+
+Contributing to collaborative open-source projects through feature development, bug fixes, testing, and pull-request based workflows.
+
+**Projects**
+
+- BookMyVenue
+- FoodSnap AI
+- Pixel Peep
+
+**Focus**
+
+`Open Source` • `GitHub` • `Code Review` • `Collaboration`
 
 </td>
-<td width="30%" valign="top">
 
-**Focus areas**
-<br/>
-Open Source · Code Review · Collaborative Dev
+<td width="25%" align="center">
+
+### Workflow
+
+Issues
+
+Pull Requests
+
+Reviews
+
+Testing
+
+Git
 
 </td>
+
 </tr>
+
 </table>
 
-<br/>
+---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
+
+> These are the projects that best represent my engineering approach—from machine learning research to production-ready AI systems.
+
+---
+
+## 🧩 Agent Orchestration Layer
+
+*A workflow engine for coordinating multiple AI agents.*
+
+Rather than hardcoding interactions between LLMs, this project introduces an orchestration layer that routes work between specialized agents through reusable workflows and REST APIs.
+
+### Highlights
+
+- Multi-agent task routing
+- REST-based communication
+- Prompt-engineered coordination
+- Retrieval-Augmented Generation (RAG)
+- Modular workflow architecture
+
+**Tech Stack**
+
+`Python` • `FastAPI` • `LangChain` • `FAISS` • `Ollama`
+
+🔗 Repository:
+https://github.com/farizsalman/global-hackathon-v1
+
+---
+
+## 🍛 FoodEye
+
+*Real-time Indian food recognition using computer vision.*
+
+FoodEye addresses the lack of Indian cuisine representation in traditional food recognition models by training a custom object detection model on annotated datasets.
+
+### Highlights
+
+- Custom-trained YOLO model
+- Dataset preparation and annotation
+- Real-time inference
+- End-to-end computer vision pipeline
+
+**Tech Stack**
+
+`Python`
+
+`YOLO`
+
+`OpenCV`
+
+`Roboflow`
+
+🔗 Repository:
+https://github.com/farizsalman/foodeye
+
+---
+
+## 🐟 Fish Freshness Classifier
+
+*Deep learning model for automated fish freshness prediction.*
+
+A CNN-powered application capable of classifying fish freshness through uploaded images or live camera input.
+
+### Highlights
+
+- CNN image classification
+- 85% prediction accuracy
+- Streamlit deployment
+- Hugging Face model hosting
+- Real-time inference
+
+**Tech Stack**
+
+`TensorFlow`
+
+`Python`
+
+`Streamlit`
+
+`Hugging Face`
+
+🌐 Live Demo
+
+https://fish-freshness-classifier.streamlit.app/
+
+🔗 Repository
+
+https://github.com/farizsalman/Fish-Freshness-Classifier
+
+---
+
+## 🌱 Open Source Contributions
+
+Contributing to multiple community-driven software projects through collaborative GitHub development.
+
+### Contributions include
+
+- Feature implementation
+- Bug fixes
+- Testing
+- Documentation improvements
+- Pull request reviews
+
+**Organizations**
+
+- WeCode Community
+
+https://github.com/WeCode-Community-Dev
+
+---
+
+# 📌 Featured Repositories
+
+| Repository | Description |
+|------------|-------------|
+| 🧩 **Agent Orchestration Layer** | Production-inspired orchestration framework for coordinating AI agents. |
+| 🍛 **FoodEye** | YOLO-powered Indian food recognition system. |
+| 🐟 **Fish Freshness Classifier** | CNN-based image classification with live deployment. |
+| 🌱 **Open Source Contributions** | Contributions across multiple collaborative projects. |
+
+---
+
+# 💡 Engineering Philosophy
+
+I enjoy building systems that don't stop at model training.
+
+Every project follows the same engineering lifecycle:
+
+- Understand the problem
+- Build reliable datasets
+- Engineer meaningful features
+- Train and evaluate rigorously
+- Deploy through APIs or applications
+- Automate repetitive workflows
+- Continuously improve using real-world feedback
+
+That mindset shapes every project I build, whether it's predictive machine learning, computer vision, or Generative AI.
+---
+
+# 🏆 Achievements
 
 <table width="100%">
+
 <tr>
+
 <td width="50%" valign="top">
-<h3>🧩 Agent Orchestration Layer</h3>
-<i>"n8n for AI agents"</i>
 
-**Problem** — Coordinating multiple LLM agents to complete a task usually means hand-wiring every handoff.
+## 🥇 Best Paper Award
 
-**Solution** — A workflow layer that routes tasks between agents automatically, using prompt-engineered coordination and REST endpoints for agent-to-agent communication.
+**Pravartana National Conference**  
+**IEEE Bangalore Section**
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/> <img src="https://img.shields.io/badge/RAG-6D28D9?style=flat-square"/> <img src="https://img.shields.io/badge/AI%20Agents-6D28D9?style=flat-square"/>
+**November 2024**
 
-**Highlights**
-- Multi-agent task routing via prompt-engineered workflows
-- REST API endpoints for agent communication
-- RAG pipeline exploration with embeddings + vector search
-
-📦 [Repository](https://github.com/farizsalman/global-hackathon-v1)
+Awarded **Best Paper** for research presented at a national-level IEEE conference.
 
 </td>
+
 <td width="50%" valign="top">
-<h3>🍛 FoodEye</h3>
-<i>Real-time Indian food detection</i>
 
-**Problem** — Most food-recognition models are trained on Western cuisine and fail on Indian dishes.
+## ⚡ Hac'KP Hackathon 2025
 
-**Solution** — A YOLO-based computer vision app trained on a custom-annotated dataset of Indian food, wrapped in a reusable real-time inference pipeline.
+**Kerala Police Cyberdome**
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/> <img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/Roboflow-6706CE?style=flat-square&logo=roboflow&logoColor=white"/>
+**August 2025**
 
-**Highlights**
-- Custom-trained model on annotated food image datasets
-- Reusable pipeline for real-time classification
-- End-to-end flow: data prep → train → evaluate → deploy
-
-📦 [Repository](https://github.com/farizsalman/foodeye)
+Selected for **Phase 2** and contributed as part of the AI team.
 
 </td>
+
 </tr>
-<tr><td colspan="2"><br/></td></tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🐟 Fish Freshness Classifier</h3>
-<i>CNN-powered freshness detection — 85% accuracy</i>
 
-**Problem** — Determining fish freshness visually is subjective and inconsistent.
-
-**Solution** — A custom CNN trained on a curated image dataset, hosted on Hugging Face and served through an interactive Streamlit app with live camera + upload support.
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-
-**Highlights**
-- 85% prediction accuracy on held-out data
-- Real-time inference via camera and file upload
-- Automated model retrieval from Hugging Face Hub
-
-🌐 [Live Demo](https://fish-freshness-classifier.streamlit.app/) · 📦 [Repository](https://github.com/farizsalman/Fish-Freshness-Classifier)
-
-</td>
-<td width="50%" valign="top">
-<h3>🌱 Community Contributions</h3>
-<i>BookMyVenue · FoodSnap AI · Pixel Peep</i>
-
-**Problem** — Open-source projects need consistent, reviewed contributions to stay healthy.
-
-**Solution** — Regular feature work, bug fixes, and testing across three community projects under Wecode Community, collaborating through standard GitHub workflows.
-
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-
-**Highlights**
-- Feature development and bug fixes across 3 active projects
-- PR-based workflow with issue tracking and code review
-
-🏢 [Organization](https://github.com/WeCode-Community-Dev) · 🌐 [Community](https://wecodecommunity.com)
-
-</td>
-</tr>
 </table>
 
-<br/>
+---
 
-## 📈 GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=farizsalman&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=A78BFA" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=farizsalman&theme=tokyonight&hide_border=true&background=0d1117&ring=A78BFA&fire=A78BFA" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=farizsalman&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=farizsalman&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=A78BFA&line=A78BFA" width="100%"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=farizsalman&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
-
-</div>
-
-<br/>
-
-## 🏆 Achievements
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-**🥇 Best Paper Award**
-<br/>
-Pravartana National Conference, IEEE Bangalore Section — Nov 2024
-<br/>
-<sub>Awarded for original research presented at a national IEEE conference.</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**⚡ Hac'KP Hackathon 2025 — Phase 2**
-<br/>
-Kerala Police Cyberdome — Aug 2025
-<br/>
-<sub>Selected to Phase 2, worked on the AI team.</sub>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 🔭 Where I'm Headed
+# 📈 GitHub Activity
 
 <div align="center">
 
-**MLOps** → **Cloud Deployment** → **Model Monitoring** → **Production AI Infrastructure**
-
-<sub>Each stage builds on the last — right now I'm containerizing and tracking experiments; next is scaling that to the cloud and closing the loop with live monitoring.</sub>
-
-</div>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="2px"/>
-
-<div align="center">
-
-### Let's Build Something
-
-<a href="https://www.linkedin.com/in/farizsalmant"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://x.com/salmanfariz__"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-<a href="https://salmanfaris-one.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="mailto:farizsalmant@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=farizsalman&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=A78BFA"/>
 
 <br/><br/>
 
-*Most models fail after the demo. I try to build the ones that don't.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" width="100%"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=farizsalman&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=A78BFA&line=A78BFA"/>
 
 </div>
+
+---
+
+# 🎯 Core Competencies
+
+<table width="100%">
+<tr>
+
+<td width="50%" valign="top">
+
+### 🤖 AI Engineering
+
+- Predictive ML
+- Computer Vision
+- Feature Engineering
+- Time-Series ML
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🚀 GenAI & Deployment
+
+- LLMs & RAG
+- Agentic AI
+- FastAPI
+- Docker & MLOps
+
+</td>
+
+</tr>
+</table>
+
+---
+
+# 🤝 Let's Connect
+
+Thanks for visiting my profile!
+
+If you'd like to discuss ideas, collaborate on a project, or simply connect, I'd be happy to hear from you.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/farizsalmant">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/farizsalman">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://salmanfaris-one.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="mailto:farizsalmant@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## 💭 Philosophy
+
+> **"Great AI isn't just about building better models—it's about building systems that people can reliably use."**
+
+<br/>
+
+### Thanks for stopping by!
+
+If something here interests you, feel free to explore my repositories, reach out, or collaborate on exciting AI projects.
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+
+</div>
+> **Building AI systems that deliver value beyond the notebook.**
